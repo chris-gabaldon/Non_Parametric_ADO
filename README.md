@@ -48,3 +48,6 @@ This folder contains the data and analysis scripts corresponding to the pseudo-e
 
 ## Figures:
 This folder contains specific scripts for reproducing each simulation shown in the article. Each script is named FigN.py, where N corresponds to the figure number in the manuscript. Running any of these scripts will automatically generate the corresponding plot.
+
+## Supplementary Information Figures
+This folder contains scripts to reproduce the figures shown in the Supplementary Information of the article. Running any of these scripts will automatically generate the plots their names indicate.
