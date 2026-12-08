@@ -1,16 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Jun  4 12:20:43 2026
-
-@author: C_Gab
-"""
-
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Mar 18 12:23:57 2025
-
-@author: C_Gab
-"""
 #%%  Necessary functions and third-party libraries
 import math
 import random   
