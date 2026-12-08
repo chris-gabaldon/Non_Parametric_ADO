@@ -1,4 +1,3 @@
-
 import numpy as np
 np.int = int # to avoid adopy and numpy incompatibilities with the last numpy versions
 np.float = float
