@@ -1,11 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Sun Aug 30 11:36:05 2026
-
-@author: C_Gab
-"""
-
-
 from ADO_Experiment import *
 from priors import *
 
